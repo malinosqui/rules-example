@@ -1,0 +1,13 @@
+---
+description: Sprite animation and timing
+globs:
+alwaysApply: false
+---
+
+Animações curtas (2–3 frames) com alternância por tempo (t) para reduzir custo.
+Frequências típicas: 6–12 Hz; evitar depender do FPS.
+Sincronizar passos/poeira ao tocar o chão (eventos), não por frame.
+Evitar interpolações subpixel; frames desenhados em grade inteira.
+Reutilizar padrões/sprites; não alocar arrays/strings dentro do loop.
+
+@animation-template.ts

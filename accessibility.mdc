@@ -1,0 +1,13 @@
+---
+description: Accessibility and UX
+globs:
+alwaysApply: false
+---
+
+Controles acessíveis: teclado completo (Espaço, Setas, WASD), toque/tap em mobile.
+Fornecer opção de reduzir efeitos visuais (scanlines/vinheta) e áudio (mute) e persistir preferências.
+Mensagens curtas e legíveis; contraste suficiente; evitar piscadas intensas.
+Evitar dependência de cores para feedback importante; usar formas/ícones/posições.
+Não travar foco do navegador; permitir sair com Esc (se menus forem adicionados).
+
+@a11y-template.ts

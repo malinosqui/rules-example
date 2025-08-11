@@ -1,0 +1,12 @@
+---
+description: Assets e sprites
+globs:
+alwaysApply: false
+---
+
+Preferir sprites procedurais/padrões em código; se usar imagens, PNG 1x sem suavização.
+Nome de arquivo snake_case; armazenar em assets/.
+Manter dimensões pequenas (≈8–16 px) para combinar com o estilo pixel art.
+Ao desenhar imagens, garantir imageSmoothingEnabled = false e escala inteira.
+
+@assets-template.ts
