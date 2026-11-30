@@ -1,1 +1,1 @@
-export const fee = (n: number) => n * 10;
+export const fee = (n: number) => n * 12;
